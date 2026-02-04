@@ -1,0 +1,4 @@
+Name,Type,Flowrate,Pressure,Temperature
+Pump A,Centrifugal,100,50,60
+Valve B,Gate,0,10,25
+Reactor C,Batch,500,200,150
